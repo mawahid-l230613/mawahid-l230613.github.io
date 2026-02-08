@@ -7,7 +7,7 @@
 <body>    
 <br>   
 <img src="gamelogo2.png" alt="game logo">     
-<h2>Check out cool and quirky game teaser by MUJI: </h2>
+<h2>place holder content </h2>
 <a href="https://www.youtube.com/embed/eYjpP7DTkQ0">here</a>     
 <p>PC LINK:</p>
 <a href="https://drive.google.com/file/d/1__IVOjkyQu7f_CtIuQo_E5cHAdQChQar/view?usp=sharing" target="_blank"> <img src="current_menu.png" alt="pc download" width="100%"> </a>
