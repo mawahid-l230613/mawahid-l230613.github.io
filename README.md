@@ -23,7 +23,6 @@
 * 📄 **Data Analysis with R Programming** — Google (Issued Jul 2024)
 * 📄 **Introduction to Game Design** — Issued by California Institute of the Arts (Issued Jan 2025)
 * 📄 **Certificate of Appreciation of coderush** — Google Developers Group Information Technology University (Issued Feb 2025)
-
 ---
 
 ## Featured Projects
@@ -131,9 +130,9 @@ locally hosted ideas boards (projects with different grids) with images and vide
 ---
 
 ### The Terminator
-<img src="ichiban library/pic1.png" width="180"/>
-<img src="ichiban library/pic2.png" width="180"/>
-<img src="ichiban library/pic3.png" width="180"/>
+<img src="terminator/pic (1).png" width="180"/>
+<img src="terminator/pic (2).png" width="180"/>
+<img src="terminator/pic (3).png" width="180"/>
 
 **Description:**
 AI powered resource monitoring app for windows uses the psutil python library to monitor information on a django backend with a react native frontend.  
